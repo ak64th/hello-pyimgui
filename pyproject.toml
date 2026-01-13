@@ -1,0 +1,16 @@
+[project]
+name = "hello-pyimgui"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "imgui>=2.0.0",
+    "pygame-ce>=2.5.6",
+    "pyopengl>=3.1.10",
+]
+
+[dependency-groups]
+dev = [
+    "cx-freeze>=8.5.3",
+]
